@@ -11,6 +11,16 @@ An application used for indexing issue properties to allow Alert to map notifica
 atlas-run
 ```
 
+## Jira Cloud and Forge ##
+
+The Jira Cloud app is being migrated from Atlassian Connect to Forge. The Forge
+app indexes the same Alert issue property fields so Alert can continue finding
+its Jira issues. The migration is intended to provide a Forge successor through
+the existing Marketplace listing.
+
+The existing Jira Server/Data Center P2 plugin is separate and is not affected
+by the Cloud migration.
+
 ## Where can I get the latest release? ##
 
 You can download the latest from GitHub: https://github.com/blackducksoftware/alert-issue-property-indexer/releases
