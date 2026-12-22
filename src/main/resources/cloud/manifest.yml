@@ -1,0 +1,49 @@
+app:
+  id: ari:cloud:ecosystem::app/4593e220-b5b2-4b9d-8ea3-d99560e9df9d
+  runtime:
+    name: nodejs24.x
+  connect:
+    key: com.blackduck.integration.alert
+
+modules:
+  jira:entityProperty:
+    - key: "com-blackduck-integration-alert"
+      entityType: "issue"
+      propertyKey: com-blackduck-integration-alert
+      values:
+        - path: provider
+          type: string
+        - path: providerUrl
+          type: string
+        - path: topicName
+          type: string
+        - path: topicValue
+          type: string
+        - path: subTopicName
+          type: string
+        - path: subTopicValue
+          type: string
+        - path: category
+          type: string
+        - path: componentName
+          type: string
+        - path: componentValue
+          type: string
+        - path: subComponentName
+          type: string
+        - path: subComponentValue
+          type: string
+        - path: additionalKey
+          type: string
+        - path: alert9Migrated
+          type: string
+
+  connectToForgeMigration:
+    - key: alert-forge-migration
+      migrationGuideUrl: https://docs.blackduck.com/r/alert/latest/black-duck-alert-user-guide/alert-issue-property-indexer.html
+      willMigrateToForgeBeforeEOS: UNDECIDED
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
